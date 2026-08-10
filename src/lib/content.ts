@@ -555,7 +555,7 @@ export const stats: Stat[] = [
   {
     id: "certificates",
     label: { en: "Certificates Earned", ar: "شهادات حاصلة عليها" },
-    value: 19,
+    value: 24,
     hue: ["#a78bfa", "#7c3aed"],
   },
   {
@@ -1042,6 +1042,23 @@ export const certificates: Certificate[] = [
 
   /* ── Participation & membership ── */
   {
+    /* Corroborates the Head of PR role in the Experience app — same period,
+       signed off by the community's supervisor and president. */
+    id: "manufacturing-pr-leadership",
+    category: "participation",
+    title: {
+      en: "Certificate of Achievement — Leader of Public Relations",
+      ar: "شهادة إنجاز — قائدة قسم العلاقات العامة",
+    },
+    issuer: {
+      en: "Manufacturing Community",
+      ar: "مجتمع التصنيع",
+    },
+    date: { en: "February – December 2025", ar: "فبراير – ديسمبر 2025" },
+    file: "/certificates/manufacturing-pr-leadership.pdf",
+    hue: ["#fbbf24", "#ea580c"],
+  },
+  {
     id: "microsoft-club-membership",
     category: "participation",
     title: { en: "Microsoft Club Membership", ar: "شهادة عضوية نادي مايكروسوفت" },
@@ -1099,7 +1116,10 @@ export const CERTIFICATE_CATEGORIES: { id: CertificateCategory; label: L }[] = [
   { id: "training", label: { en: "Training", ar: "التدريب" } },
   { id: "courses", label: { en: "Courses", ar: "الدورات" } },
   { id: "volunteering", label: { en: "Volunteering", ar: "التطوع" } },
-  { id: "participation", label: { en: "Participation", ar: "المشاركات" } },
+  {
+    id: "participation",
+    label: { en: "Participation Certificates", ar: "شهادات المشاركة" },
+  },
 ];
 
 /* ── Resume & contact ──────────────────────────────────────── */

@@ -1,0 +1,204 @@
+export type Locale = "en" | "ar";
+
+/* `badge` is a short glyph rather than a flag emoji: Windows renders no flag
+   emoji at all (you get "US"), and a flag is a country, not a language. */
+export const LOCALES: {
+  code: Locale;
+  label: string;
+  native: string;
+  badge: string;
+  dir: "ltr" | "rtl";
+}[] = [
+  { code: "en", label: "English", native: "English", badge: "En", dir: "ltr" },
+  { code: "ar", label: "Arabic", native: "العربية", badge: "ع", dir: "rtl" },
+];
+
+const en = {
+  os: {
+    name: "Sarah OS",
+    version: "v1.0",
+    tagline: "A digital workspace, not a website",
+  },
+  boot: {
+    initializing: "Initializing",
+    lines: [
+      "Mounting core modules…",
+      "Loading design system…",
+      "Establishing secure session…",
+      "Indexing projects & experience…",
+      "Calibrating interface…",
+      "Ready.",
+    ],
+    press: "Press any key to continue",
+  },
+  lang: {
+    title: "Select your language",
+    subtitle: "You can change this anytime from the taskbar",
+    continue: "Continue",
+  },
+  desktop: {
+    welcome: "Welcome",
+    doubleClickHint: "Double-click an icon to open an app",
+    tapHint: "Tap an icon to open an app",
+  },
+  menu: {
+    theme: "Appearance",
+    language: "Language",
+    light: "Light",
+    dark: "Dark",
+    restart: "Restart Sarah OS",
+    closeAll: "Close all windows",
+  },
+  window: {
+    close: "Close",
+    minimize: "Minimize",
+    maximize: "Maximize",
+    restore: "Restore",
+  },
+  apps: {
+    about: "About",
+    projects: "Projects",
+    experience: "Experience",
+    impact: "Impact",
+    skills: "Skills",
+    gallery: "Gallery",
+    certificates: "Certificates",
+    resume: "Resume",
+    contact: "Contact",
+  },
+  appDesc: {
+    about: "Who I am",
+    projects: "What I've built",
+    experience: "Where I've worked",
+    impact: "Numbers that matter",
+    skills: "What I know",
+    gallery: "Moments",
+    certificates: "Credentials",
+    resume: "The one-pager",
+    contact: "Say hello",
+  },
+  common: {
+    overview: "Overview",
+    problem: "Problem",
+    solution: "Solution",
+    role: "My Role",
+    tech: "Technologies",
+    screenshots: "Screenshots",
+    demo: "Live Demo",
+    github: "GitHub",
+    download: "Download",
+    preview: "Preview",
+    close: "Close",
+    back: "Back",
+    confidential: "Confidential",
+    confidentialNote:
+      "The original document cannot be displayed — it belongs to the organization. What you see is a structural representation only.",
+    comingSoon: "Content coming soon",
+    send: "Send message",
+    sending: "Sending…",
+    sent: "Message sent",
+    name: "Name",
+    email: "Email",
+    subject: "Subject",
+    message: "Message",
+  },
+};
+
+/* No `as const` here on purpose: the Arabic dictionary must satisfy the same
+   *shape*, not the same string literals. */
+type Dict = typeof en;
+
+/* Arabic mirrors the English shape exactly. */
+const ar: Dict = {
+  os: {
+    name: "نظام سارة",
+    version: "الإصدار ١٫٠",
+    tagline: "مساحة عمل رقمية، لا مجرد موقع",
+  },
+  boot: {
+    initializing: "جارٍ التشغيل",
+    lines: [
+      "تحميل الوحدات الأساسية…",
+      "تهيئة النظام البصري…",
+      "تأمين الجلسة…",
+      "فهرسة المشاريع والخبرات…",
+      "معايرة الواجهة…",
+      "جاهز.",
+    ],
+    press: "اضغط أي مفتاح للمتابعة",
+  },
+  lang: {
+    title: "اختر لغتك",
+    subtitle: "يمكنك تغييرها في أي وقت من شريط المهام",
+    continue: "متابعة",
+  },
+  desktop: {
+    welcome: "أهلاً بك",
+    doubleClickHint: "انقر نقرًا مزدوجًا على أي أيقونة لفتح التطبيق",
+    tapHint: "اضغط على أي أيقونة لفتح التطبيق",
+  },
+  menu: {
+    theme: "المظهر",
+    language: "اللغة",
+    light: "فاتح",
+    dark: "داكن",
+    restart: "إعادة تشغيل النظام",
+    closeAll: "إغلاق جميع النوافذ",
+  },
+  window: {
+    close: "إغلاق",
+    minimize: "تصغير",
+    maximize: "تكبير",
+    restore: "استعادة",
+  },
+  apps: {
+    about: "نبذة",
+    projects: "المشاريع",
+    experience: "الخبرات",
+    impact: "الأثر",
+    skills: "المهارات",
+    gallery: "المعرض",
+    certificates: "الشهادات",
+    resume: "السيرة الذاتية",
+    contact: "تواصل",
+  },
+  appDesc: {
+    about: "من أنا",
+    projects: "ما بنيته",
+    experience: "أين عملت",
+    impact: "أرقام لها معنى",
+    skills: "ما أتقنه",
+    gallery: "لحظات",
+    certificates: "الاعتمادات",
+    resume: "الملف التعريفي",
+    contact: "قل مرحبًا",
+  },
+  common: {
+    overview: "نظرة عامة",
+    problem: "المشكلة",
+    solution: "الحل",
+    role: "دوري",
+    tech: "التقنيات",
+    screenshots: "لقطات",
+    demo: "عرض مباشر",
+    github: "غيت هَب",
+    download: "تحميل",
+    preview: "معاينة",
+    close: "إغلاق",
+    back: "رجوع",
+    confidential: "سرّي",
+    confidentialNote:
+      "لا يمكن عرض المستند الأصلي — فهو ملك للجهة. ما تراه هنا تمثيل هيكلي فقط.",
+    comingSoon: "المحتوى قريبًا",
+    send: "إرسال الرسالة",
+    sending: "جارٍ الإرسال…",
+    sent: "تم إرسال الرسالة",
+    name: "الاسم",
+    email: "البريد الإلكتروني",
+    subject: "الموضوع",
+    message: "الرسالة",
+  },
+};
+
+export const dictionaries: Record<Locale, Dict> = { en, ar };
+export type { Dict };

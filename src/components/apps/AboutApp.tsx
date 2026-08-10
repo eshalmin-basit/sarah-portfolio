@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { BookOpen, GraduationCap, Languages, MapPin, Quote, Sparkles, Trophy } from "lucide-react";
 import { useState } from "react";
+import { AvatarGlyph } from "@/components/ui/AvatarGlyph";
 import { AppShell, Card, Chip, SectionTitle, T } from "@/components/ui/primitives";
 import { profile } from "@/lib/content";
 import { useT } from "@/lib/i18n/LocaleProvider";
@@ -30,14 +31,7 @@ export function AboutApp() {
                 className="h-full w-full object-cover"
               />
             ) : (
-              <div
-                className="grid h-full w-full place-items-center text-3xl font-semibold text-white"
-                style={{
-                  background: "linear-gradient(140deg, var(--os-accent), var(--os-accent-2))",
-                }}
-              >
-                {t(profile.name).charAt(0)}
-              </div>
+              <AvatarGlyph size={112} className="h-full w-full" />
             )}
           </div>
         </div>

@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
+import { T } from "@/components/ui/primitives";
+import { profile } from "@/lib/content";
 import { useLocale } from "@/lib/i18n/LocaleProvider";
 import { useOS } from "@/lib/store/useOS";
 
@@ -85,23 +87,24 @@ export function BootScreen() {
           <Logo size={78} />
         </motion.div>
 
-        {/* Wordmark */}
+        {/* The boot screen leads with who this is; "Sarah OS" stays as the
+            shell's own name in the taskbar and Start menu. */}
         <motion.h1
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15 }}
-          className="text-4xl font-semibold tracking-tight sm:text-5xl"
+          className="text-balance text-center text-[1.75rem] font-semibold leading-tight tracking-tight sm:text-4xl"
         >
-          Sarah<span className="accent-text"> OS</span>
+          <T v={profile.name} />
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.35 }}
-          className="mt-2 text-center text-[13px] text-[var(--os-text-faint)]"
+          className="mt-2.5 max-w-sm text-balance text-center text-[12.5px] leading-relaxed text-[var(--os-text-faint)]"
         >
-          {d.os.version} · {d.os.tagline}
+          {d.os.tagline}
         </motion.p>
 
         {/* Progress */}

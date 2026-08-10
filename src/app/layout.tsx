@@ -22,9 +22,9 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sarah OS — Software Engineering Portfolio",
+  title: "Sarah Abdullah Alzahrani — Interactive Portfolio",
   description:
-    "An interactive operating system built as a portfolio. Explore projects, experience, and impact inside a digital workspace.",
+    "An interactive portfolio built as an operating system. Explore the projects, experience, certificates and impact of a Computer Science student at King Abdulaziz University.",
 };
 
 export const viewport: Viewport = {

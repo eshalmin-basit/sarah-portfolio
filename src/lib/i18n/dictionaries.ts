@@ -17,7 +17,7 @@ const en = {
   os: {
     name: "Sarah OS",
     version: "v1.0",
-    tagline: "A digital workspace, not a website",
+    tagline: "Interactive portfolio · Computer Science, King Abdulaziz University",
   },
   boot: {
     initializing: "Initializing",
@@ -113,7 +113,7 @@ const ar: Dict = {
   os: {
     name: "نظام سارة",
     version: "الإصدار ١٫٠",
-    tagline: "مساحة عمل رقمية، لا مجرد موقع",
+    tagline: "معرض أعمال تفاعلي · علوم الحاسب، جامعة الملك عبدالعزيز",
   },
   boot: {
     initializing: "جارٍ التشغيل",

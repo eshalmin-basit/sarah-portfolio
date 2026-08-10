@@ -35,7 +35,7 @@ export function SkillsApp() {
 
       {/* ── Technical ── */}
       <section className="mb-7">
-        <SectionTitle>
+        <SectionTitle hint={`${technicalSkills.length}`}>
           <span className="inline-flex items-center gap-1.5">
             <Terminal size={12} /> {t({ en: "Technical Skills", ar: "المهارات التقنية" })}
           </span>
@@ -48,17 +48,22 @@ export function SkillsApp() {
         </div>
       </section>
 
-      {/* ── Creative & professional ── */}
+      {/* ── Creative & professional ──
+          Same card treatment and same grid as the technical section: these
+          carry equal weight in Sarah's profile, so they get equal billing. */}
       <section className="mb-7">
-        <SectionTitle>
+        <SectionTitle hint={`${professionalSkills.length}`}>
           <span className="inline-flex items-center gap-1.5">
             <Sparkles size={12} />
-            {t({ en: "Creative & Professional", ar: "الإبداعية والمهنية" })}
+            {t({ en: "Creative & Professional Skills", ar: "المهارات الإبداعية والمهنية" })}
           </span>
         </SectionTitle>
-        {professionalSkills.map((group, gi) => (
-          <TagGroup key={group.id} group={group} index={gi} bare />
-        ))}
+
+        <div className="grid gap-3.5 @2xl:grid-cols-2">
+          {professionalSkills.map((group, gi) => (
+            <TagGroup key={group.id} group={group} index={gi} />
+          ))}
+        </div>
       </section>
 
       {/* ── Toolkit ── */}
@@ -110,35 +115,10 @@ export function SkillsApp() {
 function TagGroup({
   group,
   index,
-  bare,
 }: {
   group: (typeof technicalSkills)[number];
   index: number;
-  bare?: boolean;
 }) {
-  const body = (
-    <div className="flex flex-wrap gap-1.5">
-      {group.items.map((item, i) => (
-        <motion.span
-          key={i}
-          initial={{ opacity: 0, scale: 0.92 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.03 + i * 0.022 }}
-          className="rounded-full border px-2.5 py-1 text-[12px] font-medium leading-none"
-          style={{
-            borderColor: `${group.hue[0]}4d`,
-            background: `linear-gradient(120deg, ${group.hue[0]}1f, ${group.hue[1]}1f)`,
-            color: group.hue[0],
-          }}
-        >
-          <T v={item} />
-        </motion.span>
-      ))}
-    </div>
-  );
-
-  if (bare) return body;
-
   return (
     <motion.div
       initial={{ opacity: 0, y: 12 }}
@@ -159,7 +139,24 @@ function TagGroup({
           <T v={group.label} />
         </h4>
       </div>
-      <div className="relative">{body}</div>
+      <div className="relative flex flex-wrap gap-1.5">
+        {group.items.map((item, i) => (
+          <motion.span
+            key={i}
+            initial={{ opacity: 0, scale: 0.92 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.03 + i * 0.022 }}
+            className="rounded-full border px-2.5 py-1 text-[12px] font-medium leading-none"
+            style={{
+              borderColor: `${group.hue[0]}4d`,
+              background: `linear-gradient(120deg, ${group.hue[0]}1f, ${group.hue[1]}1f)`,
+              color: group.hue[0],
+            }}
+          >
+            <T v={item} />
+          </motion.span>
+        ))}
+      </div>
     </motion.div>
   );
 }

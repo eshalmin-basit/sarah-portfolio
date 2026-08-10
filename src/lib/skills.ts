@@ -55,21 +55,41 @@ export const technicalSkills: SkillGroup[] = [
   },
 ];
 
+/**
+ * Split into themed groups rather than one flat list of fifteen. Sarah's
+ * non-technical skills carry as much weight as her technical ones — a single
+ * undifferentiated tag cloud read as an afterthought next to the categorised
+ * technical cards. Same shape, same card treatment, equal billing.
+ */
 export const professionalSkills: SkillGroup[] = [
   {
-    id: "professional",
-    label: { en: "Creative & Professional", ar: "الإبداعية والمهنية" },
-    hue: ["#f472b6", "#fb923c"],
+    id: "thinking",
+    label: { en: "Thinking & Problem Solving", ar: "التفكير وحل المشكلات" },
+    hue: ["#f472b6", "#db2777"],
     items: [
       { en: "Analytical Thinking", ar: "التفكير التحليلي" },
       { en: "Problem Analysis", ar: "تحليل المشكلات" },
       { en: "Problem Solving", ar: "حل المشكلات" },
       { en: "Critical Thinking", ar: "التفكير النقدي" },
       { en: "Creative Thinking", ar: "التفكير الإبداعي" },
+    ],
+  },
+  {
+    id: "communication",
+    label: { en: "Communication & Content", ar: "التواصل والمحتوى" },
+    hue: ["#fbbf24", "#ea580c"],
+    items: [
+      { en: "Communication", ar: "التواصل" },
       { en: "Content Writing", ar: "كتابة المحتوى" },
       { en: "Public Speaking", ar: "التحدث أمام الجمهور" },
       { en: "Presentation Skills", ar: "مهارات العرض والتقديم" },
-      { en: "Communication", ar: "التواصل" },
+    ],
+  },
+  {
+    id: "leadership",
+    label: { en: "Leadership & Coordination", ar: "القيادة والتنسيق" },
+    hue: ["#a78bfa", "#7c3aed"],
+    items: [
       { en: "Leadership", ar: "القيادة" },
       { en: "Teamwork", ar: "العمل الجماعي" },
       { en: "Project Planning & Coordination", ar: "تخطيط المشاريع وتنسيقها" },

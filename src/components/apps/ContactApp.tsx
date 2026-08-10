@@ -119,12 +119,12 @@ export function ContactApp() {
           </motion.div>
 
           <h2 className="text-2xl font-semibold tracking-tight">
-            {t({ en: "Let's talk", ar: "لنتحدث" })}
+            {t({ en: "Let's Connect", ar: "لنتواصل" })}
           </h2>
-          <p className="mx-auto mt-1.5 max-w-md text-[13px] leading-relaxed text-[var(--os-text-dim)]">
+          <p className="mx-auto mt-1.5 max-w-lg text-[13px] leading-relaxed text-[var(--os-text-dim)]">
             {t({
-              en: "Open to internships, cooperative training and entry-level roles — or just a good conversation about building things.",
-              ar: "منفتحة على التدريب التعاوني والفرص المبتدئة — أو حتى حديث جيد عن بناء الأشياء.",
+              en: "Open to collaboration, professional opportunities, and meaningful projects — always interested in connecting with people who are building, creating, and making an impact.",
+              ar: "منفتحة على التعاون والفرص المهنية والمشاريع ذات المعنى — ويسعدني دائمًا التواصل مع من يبنون ويبتكرون ويصنعون أثرًا.",
             })}
           </p>
 

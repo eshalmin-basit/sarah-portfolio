@@ -162,6 +162,139 @@ export interface Organization {
 
 export const organizations: Organization[] = [
   {
+    /* Listed first: her only formal cooperative training, and the largest team
+       she's led. Everything below it is student-organisation work. */
+    id: "edvia",
+    name: {
+      en: "Edvia Program — Deanship of E-Learning & Distance Education",
+      ar: "برنامج Edvia — عمادة التعلّم الإلكتروني والتعليم عن بُعد",
+    },
+    kind: { en: "Cooperative Training · King Abdulaziz University", ar: "تدريب تعاوني · جامعة الملك عبدالعزيز" },
+    period: { en: "2026", ar: "٢٠٢٦" },
+    summary: {
+      en: "Led a 12-student team across three tracks — Programming & Automation, Artificial Intelligence, and Digital Content Generation — while working hands-on in two of them and overseeing the third.",
+      ar: "قدت فريقًا من ١٢ طالبًا عبر ثلاثة مسارات — البرمجة والأتمتة، والذكاء الاصطناعي، وإنتاج المحتوى الرقمي — مع مشاركة عملية في مسارين والإشراف على الثالث.",
+    },
+    hue: ["#34d399", "#0f766e"],
+    tabs: [
+      {
+        id: "leadership",
+        label: { en: "Team Leadership", ar: "قيادة الفريق" },
+        responsibilities: [
+          {
+            en: "Led a 12-student team split across Programming & Automation, Artificial Intelligence, and Digital Content Generation.",
+            ar: "قيادة فريق من ١٢ طالبًا موزّعين على مسارات البرمجة والأتمتة والذكاء الاصطناعي وإنتاج المحتوى الرقمي.",
+          },
+          {
+            en: "Contributed directly to two tracks while overseeing the third, rather than managing at a distance.",
+            ar: "المساهمة العملية في مسارين مع الإشراف على الثالث، بدلًا من الإدارة عن بُعد.",
+          },
+        ],
+        achievements: [
+          {
+            en: "Coordinated three parallel workstreams to a single delivery for the Deanship.",
+            ar: "تنسيق ثلاثة مسارات متوازية وصولًا إلى تسليم موحّد للعمادة.",
+          },
+        ],
+        outcomes: [],
+        photos: [],
+        documents: [
+          {
+            title: { en: "Project Files", ar: "ملفات المشروع" },
+            note: {
+              en: "Documentation and deliverables from the training period.",
+              ar: "الوثائق والمخرجات من فترة التدريب.",
+            },
+            confidential: false,
+            href: "https://drive.google.com/drive/folders/1OnhNoTJ11Hcx9-n26n6ZXvaO9IkyiLMQ",
+          },
+        ],
+      },
+      {
+        id: "programming",
+        label: { en: "Programming & Automation", ar: "البرمجة والأتمتة" },
+        responsibilities: [
+          {
+            en: "Worked on the Course Evaluation and Development System from analysis through implementation.",
+            ar: "العمل على نظام تقييم وتطوير المقررات من مرحلة التحليل حتى التنفيذ.",
+          },
+          {
+            en: "Reviewed and refined the SRS and PRD, analysed functional and non-functional requirements, defined user roles and permissions, and prepared user stories.",
+            ar: "مراجعة وتحسين وثيقتَي SRS وPRD، وتحليل المتطلبات الوظيفية وغير الوظيفية، وتحديد أدوار المستخدمين وصلاحياتهم، وإعداد قصص المستخدم.",
+          },
+          {
+            en: "Reviewed system workflows, architecture, engineering diagrams, API specifications, hosting requirements and the implementation plan.",
+            ar: "مراجعة مسارات العمل والمعمارية والمخططات الهندسية ومواصفات واجهات البرمجة ومتطلبات الاستضافة وخطة التنفيذ.",
+          },
+        ],
+        achievements: [
+          {
+            en: "Built and refined the system interfaces in HTML, CSS and JavaScript, then moved them into Visual Studio for integration.",
+            ar: "بناء واجهات النظام وتحسينها بلغات HTML وCSS وJavaScript، ثم نقلها إلى Visual Studio للتكامل.",
+          },
+          {
+            en: "Started back-end development in C# and ASP.NET, with the project managed and shared through GitHub.",
+            ar: "بدء تطوير الواجهة الخلفية بلغة C# وإطار ASP.NET، مع إدارة المشروع ومشاركته عبر GitHub.",
+          },
+        ],
+        outcomes: [
+          {
+            en: "Database and server planning were carried out as part of the overall system architecture.",
+            ar: "أُنجز تخطيط قاعدة البيانات والخوادم كجزء من معمارية النظام الشاملة.",
+          },
+        ],
+        photos: [],
+        documents: [],
+      },
+      {
+        id: "ai",
+        label: { en: "Artificial Intelligence", ar: "الذكاء الاصطناعي" },
+        responsibilities: [
+          {
+            en: "Oversaw the team's work on AI-powered educational tools and followed their progress throughout development.",
+            ar: "الإشراف على عمل الفريق في الأدوات التعليمية المعتمدة على الذكاء الاصطناعي ومتابعة تقدّمه طوال مراحل التطوير.",
+          },
+        ],
+        achievements: [
+          {
+            en: "The team used ChatGPT, Claude Code and GitHub to build educational AI solutions.",
+            ar: "استخدم الفريق ChatGPT وClaude Code وGitHub لبناء حلول تعليمية بالذكاء الاصطناعي.",
+          },
+        ],
+        outcomes: [],
+        photos: [],
+        documents: [],
+      },
+      {
+        id: "content",
+        label: { en: "Digital Content Generation", ar: "إنتاج المحتوى الرقمي" },
+        responsibilities: [
+          {
+            en: "Produced digital learning content for university courses, including educational videos and course materials.",
+            ar: "إنتاج محتوى تعليمي رقمي للمقررات الجامعية، يشمل مقاطع فيديو تعليمية ومواد دراسية.",
+          },
+          {
+            en: "Handled slide preparation, script writing, AI-assisted voice-over with ElevenLabs, and visual content in PowerPoint and Canva.",
+            ar: "إعداد الشرائح وكتابة النصوص والتعليق الصوتي بمساعدة ElevenLabs، وإنتاج المحتوى البصري عبر PowerPoint وCanva.",
+          },
+          {
+            en: "Used ChatGPT, Gemini and Microsoft Copilot to support content generation.",
+            ar: "استخدام ChatGPT وGemini وMicrosoft Copilot لدعم إنتاج المحتوى.",
+          },
+        ],
+        achievements: [
+          {
+            en: "Tested and reviewed the Video Evaluation and Development System, supporting assessment of educational video content.",
+            ar: "اختبار ومراجعة نظام تقييم وتطوير الفيديو، بما يدعم تقييم المحتوى المرئي التعليمي.",
+          },
+        ],
+        outcomes: [],
+        photos: [],
+        documents: [],
+      },
+    ],
+  },
+  {
     id: "kau",
     name: { en: "King Abdulaziz University", ar: "جامعة الملك عبدالعزيز" },
     kind: { en: "University · Technical & Leadership", ar: "الجامعة · تقني وقيادي" },
@@ -509,6 +642,13 @@ export const stats: Stat[] = [
     hue: ["#34d399", "#22d3ee"],
   },
   {
+    /* The Edvia cooperative training: 12 students across three tracks. */
+    id: "team",
+    label: { en: "Largest Team Led", ar: "أكبر فريق قُدته" },
+    value: 12,
+    hue: ["#34d399", "#0f766e"],
+  },
+  {
     id: "systems",
     label: { en: "Full-Scale Systems Built", ar: "أنظمة متكاملة مبنية" },
     value: 3,
@@ -517,7 +657,7 @@ export const stats: Stat[] = [
   {
     id: "orgs",
     label: { en: "Organizations & Committees", ar: "جهات ولجان" },
-    value: 5,
+    value: 6,
     hue: ["#fbbf24", "#f97316"],
   },
   {

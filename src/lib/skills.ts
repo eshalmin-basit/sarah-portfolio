@@ -28,6 +28,7 @@ export const technicalSkills: SkillGroup[] = [
       { en: "Java", ar: "جافا" },
       { en: "Python", ar: "بايثون" },
       { en: "JavaScript", ar: "جافاسكربت" },
+      { en: "C#", ar: "C#" },
       { en: "HTML & CSS", ar: "HTML وCSS" },
       { en: "SQL", ar: "SQL" },
       { en: "React", ar: "React" },
@@ -144,4 +145,9 @@ export const toolkit: Tool[] = [
   { id: "ms-powerpoint", name: "Microsoft PowerPoint", hex: "#D24726", fallback: "Presentation" },
   { id: "google-forms", name: "Google Forms", hex: "#7248B9", slug: "googleforms" },
   { id: "google-sheets", name: "Google Sheets", hex: "#34A853", slug: "googlesheets" },
+  /* Added after the Edvia cooperative training, where all four were used daily. */
+  { id: "chatgpt", name: "ChatGPT", hex: "#10A37F", fallback: "MessageSquare" },
+  { id: "gemini", name: "Gemini", hex: "#8E75B2", slug: "googlegemini" },
+  { id: "copilot", name: "Microsoft Copilot", hex: "#0078D4", fallback: "Sparkles" },
+  { id: "elevenlabs", name: "ElevenLabs", hex: "#C2C9D6", slug: "elevenlabs" },
 ];

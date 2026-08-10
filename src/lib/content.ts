@@ -26,15 +26,40 @@ export const profile = {
    */
   photo: "",
 
+  /* Sarah's own words — edit here, not in the component. */
   intro: {
-    en: "I'm a Computer Science student at King Abdulaziz University, and I care about building technical solutions that are structured, reliable, and actually usable. Alongside my studies I've led public relations and content work across several student organizations — which turned out to make me a better engineer, not a distracted one.",
-    ar: "طالبة علوم حاسب في جامعة الملك عبدالعزيز، يهمّني بناء حلول تقنية منظّمة وموثوقة وقابلة للاستخدام فعلًا. إلى جانب دراستي، قدت أعمال العلاقات العامة والمحتوى في عدة منظمات طلابية — وهو ما جعلني مهندسة أفضل، لا مشتّتة.",
+    en: "I'm a Computer Science student at King Abdulaziz University who enjoys understanding how things work, exploring problems from different perspectives, and turning ideas into practical solutions. My academic journey has given me the opportunity to explore different areas of computing while continuously applying what I learn through projects and practical experiences.",
+    ar: "طالبة علوم حاسب في جامعة الملك عبدالعزيز، أستمتع بفهم كيفية عمل الأشياء، والنظر إلى المشكلات من زوايا مختلفة، وتحويل الأفكار إلى حلول عملية. أتاحت لي مسيرتي الأكاديمية استكشاف مجالات متعددة في الحوسبة مع تطبيق ما أتعلّمه باستمرار عبر المشاريع والخبرات العملية.",
   },
 
-  summary: {
-    en: "Through my academic journey I've built a solid foundation in programming (Java, Python), database systems (SQL), and web development (HTML, CSS, JavaScript), applied across university projects in system design, data analysis, and problem solving. I also completed an intensive Artificial Intelligence training program with KAUST Academy in partnership with NTDP. I'm currently seeking internships, cooperative training, or entry-level opportunities.",
-    ar: "خلال مسيرتي الأكاديمية بنيت أساسًا متينًا في البرمجة (جافا، بايثون)، وأنظمة قواعد البيانات (SQL)، وتطوير الويب (HTML وCSS وJavaScript)، وطبّقتها في مشاريع جامعية تشمل تصميم الأنظمة وتحليل البيانات وحل المشكلات. كما أتممت برنامجًا تدريبيًا مكثفًا في الذكاء الاصطناعي مع أكاديمية كاوست بالشراكة مع NTDP. أبحث حاليًا عن تدريب تعاوني أو فرص مبتدئة.",
-  },
+  /**
+   * The rest of Sarah's About Me, paragraph by paragraph. The final paragraph
+   * is ours: her draft dropped the concrete details a recruiter scans for —
+   * the languages, the KAUST programme, and that she's actively looking — so
+   * they're kept here rather than lost.
+   */
+  summary: [
+    {
+      en: "I'm naturally curious, detail-oriented, and drawn to work that combines technology, creativity, and real-world impact. My interests include software development, artificial intelligence, automation, web development, and digital experiences. I enjoy the full process of building something — from understanding the problem and analyzing requirements to developing, testing, improving, and presenting the final result.",
+      ar: "أتّسم بالفضول والاهتمام بالتفاصيل، وأنجذب إلى العمل الذي يجمع بين التقنية والإبداع والأثر الواقعي. تشمل اهتماماتي تطوير البرمجيات والذكاء الاصطناعي والأتمتة وتطوير الويب والتجارب الرقمية. وأستمتع بعملية البناء كاملة — من فهم المشكلة وتحليل المتطلبات إلى التطوير والاختبار والتحسين وعرض النتيجة النهائية.",
+    },
+    {
+      en: "My journey at King Abdulaziz University has also extended beyond the classroom. Through student communities, collaborative initiatives, training experiences, and multidisciplinary teams, I have had opportunities to take responsibility, communicate with different people, coordinate projects, and contribute to initiatives across both technical and non-technical areas.",
+      ar: "امتدت مسيرتي في جامعة الملك عبدالعزيز إلى ما هو أبعد من قاعة الدراسة. فمن خلال المجتمعات الطلابية والمبادرات التعاونية والخبرات التدريبية والفرق متعددة التخصصات، أتيحت لي فرص لتحمّل المسؤولية والتواصل مع أشخاص مختلفين وتنسيق المشاريع والإسهام في مبادرات تقنية وغير تقنية.",
+    },
+    {
+      en: "Alongside my technical side, I have developed strong skills in leadership, communication, public relations, teamwork, coordination, and adaptability. These experiences have shaped the way I approach challenges, manage responsibilities, collaborate with others, and turn ideas into organized and achievable outcomes.",
+      ar: "إلى جانب الجانب التقني، طوّرت مهارات قوية في القيادة والتواصل والعلاقات العامة والعمل الجماعي والتنسيق والمرونة. وقد شكّلت هذه الخبرات طريقتي في مواجهة التحديات وإدارة المسؤوليات والتعاون مع الآخرين وتحويل الأفكار إلى نتائج منظّمة وقابلة للتحقيق.",
+    },
+    {
+      en: "I value creativity, continuous learning, and meaningful work. I'm always interested in discovering new technologies, improving the way I work, and building experiences that are not only functional, but thoughtful, useful, and capable of creating real impact.",
+      ar: "أقدّر الإبداع والتعلّم المستمر والعمل ذا المعنى. ويهمّني دائمًا اكتشاف تقنيات جديدة وتحسين أسلوب عملي وبناء تجارب لا تكتفي بأداء وظيفتها، بل تكون مدروسة ونافعة وقادرة على إحداث أثر حقيقي.",
+    },
+    {
+      en: "In practice that foundation is Java, Python and SQL, with web development in HTML, CSS and JavaScript, applied across university projects in system design, data analysis and problem solving. I also completed an intensive Artificial Intelligence training program with KAUST Academy in partnership with NTDP. I'm currently seeking internships, cooperative training, or entry-level opportunities.",
+      ar: "عمليًا، يقوم هذا الأساس على جافا وبايثون وSQL، مع تطوير الويب بلغات HTML وCSS وJavaScript، مطبّقة في مشاريع جامعية تشمل تصميم الأنظمة وتحليل البيانات وحل المشكلات. كما أتممت برنامجًا تدريبيًا مكثفًا في الذكاء الاصطناعي مع أكاديمية كاوست بالشراكة مع المركز الوطني لتنمية القطاع غير الربحي. وأبحث حاليًا عن تدريب تعاوني أو فرص مبتدئة.",
+    },
+  ],
 
   education: [
     {
@@ -771,7 +796,12 @@ export const gallery: GalleryItem[] = [
 
 /* ── Certificates ──────────────────────────────────────────── */
 
-export type CertificateCategory = "training" | "courses" | "volunteering" | "participation";
+export type CertificateCategory =
+  | "excellence"
+  | "training"
+  | "courses"
+  | "volunteering"
+  | "participation";
 
 export interface Certificate {
   id: string;
@@ -791,6 +821,37 @@ export interface Certificate {
  * that's how they'd appear on an Arabic CV. Only issuers and dates translate.
  */
 export const certificates: Certificate[] = [
+  /* ── Academic excellence ──
+     Four consecutive years of an "Excellent" GPA, issued by the Deanship of
+     Student Affairs. Listed first: it's the strongest academic signal here. */
+  ...(
+    [
+      ["2022-2023", "2022 – 2023"],
+      ["2023-2024", "2023 – 2024"],
+      ["2024-2025", "2024 – 2025"],
+      ["2025-2026", "2025 – 2026"],
+    ] as const
+  ).map(
+    ([slug, label]): Certificate => ({
+      id: `excellence-${slug}`,
+      category: "excellence",
+      title: {
+        en: `Certificate of Excellence — ${label}`,
+        ar: `شهادة تفوّق — ${label}`,
+      },
+      issuer: {
+        en: "Deanship of Student Affairs · King Abdulaziz University",
+        ar: "عمادة شؤون الطلاب · جامعة الملك عبدالعزيز",
+      },
+      date: {
+        en: `Academic year ${label} · GPA "Excellent"`,
+        ar: `العام الجامعي ${label} · تقدير «ممتاز»`,
+      },
+      file: `/certificates/excellence-${slug}.pdf`,
+      hue: ["#fde68a", "#d97706"],
+    }),
+  ),
+
   /* ── Flagship training ── */
   {
     id: "kaust-ai",
@@ -1034,6 +1095,7 @@ export const certificates: Certificate[] = [
 ];
 
 export const CERTIFICATE_CATEGORIES: { id: CertificateCategory; label: L }[] = [
+  { id: "excellence", label: { en: "Excellence Certificates", ar: "شهادات التفوّق" } },
   { id: "training", label: { en: "Training", ar: "التدريب" } },
   { id: "courses", label: { en: "Courses", ar: "الدورات" } },
   { id: "volunteering", label: { en: "Volunteering", ar: "التطوع" } },

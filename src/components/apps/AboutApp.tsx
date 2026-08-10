@@ -60,10 +60,18 @@ export function AboutApp() {
       </div>
 
       {/* ── Summary ── */}
-      <Card className="mb-6 p-5">
-        <p className="text-[13.5px] leading-relaxed text-[var(--os-text-dim)]">
-          <T v={profile.summary} />
-        </p>
+      <Card className="mb-6 space-y-3 p-5">
+        {profile.summary.map((para, i) => (
+          <motion.p
+            key={i}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.05 + i * 0.06, duration: 0.35 }}
+            className="text-[13.5px] leading-relaxed text-[var(--os-text-dim)]"
+          >
+            <T v={para} />
+          </motion.p>
+        ))}
       </Card>
 
       {/* ── Education ── */}

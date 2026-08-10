@@ -86,6 +86,7 @@ function countLabel(n: number) {
 }
 
 const FOLDER_HUES: Record<CertificateCategory, [string, string]> = {
+  excellence: ["#fde68a", "#d97706"],
   training: ["#ffd97a", "#e8a020"],
   courses: ["#8fd0ff", "#3b82f6"],
   volunteering: ["#7bead9", "#0d9488"],

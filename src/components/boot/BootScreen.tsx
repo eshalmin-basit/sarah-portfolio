@@ -9,8 +9,11 @@ import { profile } from "@/lib/content";
 import { useLocale } from "@/lib/i18n/LocaleProvider";
 import { useOS } from "@/lib/store/useOS";
 
-const STEP_MS = 430;
-const HOLD_MS = 620;
+/* Eleven lines now instead of six, so each one is quicker — the whole sequence
+   lands around 3s, which is about as long as anyone will wait to get in. */
+const STEP_MS = 250;
+/* Long enough to read "Ready to explore." before the button takes over. */
+const HOLD_MS = 900;
 
 export function BootScreen() {
   const { d } = useLocale();
@@ -127,29 +130,46 @@ export function BootScreen() {
           </div>
         </div>
 
-        {/* Init log */}
-        <div className="mt-7 h-[128px] w-full space-y-1.5" dir="ltr">
+        {/* Init log. Height is reserved up front so the layout doesn't jump as
+            lines appear, and it inherits the page direction — forcing LTR here
+            would break the Arabic sequence. */}
+        <div className="mt-7 w-full space-y-1" style={{ minHeight: lines.length * 20 }}>
           {lines.slice(0, step).map((line, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, x: -8 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.3 }}
-              className="flex items-center gap-2 font-[family-name:var(--font-mono-code)] text-[11.5px] text-[var(--os-text-dim)]"
+              transition={{ duration: 0.25 }}
+              className="flex items-center gap-2 font-[family-name:var(--font-mono-code)] text-[11.5px] text-[var(--os-text-dim)] rtl:flex-row-reverse rtl:text-right"
             >
               <Check size={12} className="shrink-0 text-[var(--os-accent)]" strokeWidth={3} />
-              <span className="truncate">{line}</span>
+              <span className="min-w-0 flex-1 truncate">{line}</span>
             </motion.div>
           ))}
         </div>
 
-        <motion.p
-          animate={{ opacity: done ? 0 : [0.25, 0.7, 0.25] }}
-          transition={{ duration: 2.2, repeat: Infinity }}
-          className="mt-2 text-[10.5px] uppercase tracking-[0.22em] text-[var(--os-text-faint)]"
-        >
-          {d.boot.press}
-        </motion.p>
+        {/* The call to action only appears once the sequence finishes, so it
+            reads as an invitation rather than a prompt to skip past something. */}
+        <div className="mt-6 h-11">
+          {done && (
+            <motion.button
+              type="button"
+              onClick={skip}
+              initial={{ opacity: 0, y: 10, scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              transition={{ type: "spring", stiffness: 320, damping: 22 }}
+              whileHover={{ scale: 1.04 }}
+              whileTap={{ scale: 0.97 }}
+              className="rounded-full px-6 py-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-[#04060f]"
+              style={{
+                background: "linear-gradient(100deg, var(--os-accent), var(--os-accent-2))",
+                boxShadow: "0 10px 34px -10px var(--os-accent)",
+              }}
+            >
+              {d.boot.press}
+            </motion.button>
+          )}
+        </div>
       </div>
     </motion.div>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BookOpen, GraduationCap, Languages, MapPin, Quote, Sparkles, Trophy } from "lucide-react";
+import { GraduationCap, Languages, MapPin, Quote, Sparkles, Trophy } from "lucide-react";
 import { useState } from "react";
 import { AvatarGlyph } from "@/components/ui/AvatarGlyph";
 import { AppShell, Card, Chip, SectionTitle, T } from "@/components/ui/primitives";
@@ -101,29 +101,6 @@ export function AboutApp() {
                 </div>
               </div>
             </Card>
-          ))}
-        </div>
-      </section>
-
-      {/* ── Coursework ── */}
-      <section className="mb-6">
-        <SectionTitle hint={`${profile.coursework.length}`}>
-          <span className="inline-flex items-center gap-1.5">
-            <BookOpen size={12} /> {t({ en: "Key Coursework", ar: "أبرز المقررات" })}
-          </span>
-        </SectionTitle>
-        <div className="flex flex-wrap gap-1.5">
-          {profile.coursework.map((c, i) => (
-            <motion.span
-              key={i}
-              initial={{ opacity: 0, scale: 0.94 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.03 + i * 0.025 }}
-            >
-              <Chip>
-                <T v={c} />
-              </Chip>
-            </motion.span>
           ))}
         </div>
       </section>

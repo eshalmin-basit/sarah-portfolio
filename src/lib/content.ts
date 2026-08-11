@@ -70,26 +70,6 @@ export const profile = {
     },
   ],
 
-  /** Key coursework, shown as chips in the About app. */
-  coursework: [
-    { en: "Programming I & II", ar: "البرمجة ١ و٢" },
-    { en: "Data Structures", ar: "هياكل البيانات" },
-    { en: "Algorithms & Data Structures", ar: "الخوارزميات وهياكل البيانات" },
-    { en: "Database I", ar: "قواعد البيانات ١" },
-    { en: "Operating Systems I", ar: "أنظمة التشغيل ١" },
-    { en: "Computer Networks I", ar: "شبكات الحاسب ١" },
-    { en: "Software Engineering I", ar: "هندسة البرمجيات ١" },
-    { en: "Artificial Intelligence I", ar: "الذكاء الاصطناعي ١" },
-    { en: "Human–Computer Interaction", ar: "تفاعل الإنسان والحاسب" },
-    { en: "Internet Application Programming", ar: "برمجة تطبيقات الإنترنت" },
-    { en: "Information Security", ar: "أمن المعلومات" },
-    { en: "Theory of Computation", ar: "نظرية الحوسبة" },
-    { en: "Computer Organization & Architecture", ar: "تنظيم ومعمارية الحاسب" },
-    { en: "Digital Logic Design", ar: "تصميم المنطق الرقمي" },
-    { en: "Discrete Structures", ar: "التراكيب المنفصلة" },
-    { en: "Applied Mathematics for Computing", ar: "الرياضيات التطبيقية للحوسبة" },
-  ],
-
   interests: [
     { en: "System design", ar: "تصميم الأنظمة" },
     { en: "Applied AI", ar: "الذكاء الاصطناعي التطبيقي" },
